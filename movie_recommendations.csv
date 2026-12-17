@@ -1,0 +1,11 @@
+movieId,title,liked_users,recommendation_score
+296,Pulp Fiction (1994),49004,55.21
+356,Forrest Gump (1994),46421,52.3
+593,"Silence of the Lambs, The (1991)",46046,51.88
+2571,"Matrix, The (1999)",42546,47.94
+527,Schindler's List (1993),41249,46.48
+50,"Usual Suspects, The (1995)",39255,44.23
+2959,Fight Club (1999),39198,44.17
+260,Star Wars: Episode IV - A New Hope (1977),34474,38.84
+858,"Godfather, The (1972)",34358,38.71
+47,Seven (a.k.a. Se7en) (1995),33335,37.56
