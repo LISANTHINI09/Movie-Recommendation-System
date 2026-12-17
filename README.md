@@ -1,91 +1,115 @@
 # Movie Recommendation & Audience Analytics System
 
-## Project Overview
-This project focuses on movie data analysis,
-audience preferences and movie recommendations.
-
-## Tools Used
-- Python
-- Jupyter Notebook
-- SQL
-- Power BI
-- Pandas
-
-## Dataset
-MovieLens Dataset
-
-## Dashboard Features
-- Total Movies Analysis
-- Genre-wise Movie Distribution
-- Top Movie Recommendations
-- Average Rating Analysis
-- Audience Tag Preferences
-- Movie Rating Analysis
-
-## Project Outcome
-An interactive Power BI dashboard
-to explore movie trends and audience preferences.
-
-
-
-# Movie Recommendation & Audience Analytics System
-
 ## 1. Project Overview
-The Movie Recommendation & Audience Analytics System is a data analytics project designed to explore movie information, audience ratings, genre distribution and movie preferences using data analysis and visualization techniques.
 
-## 2. Project Objectives
-- Analyse movie ratings and audience preferences.
+The Movie Recommendation & Audience Analytics System is a data analytics project developed to analyse movie-related information, audience ratings, genre preferences, and movie trends.
+
+This project uses the MovieLens dataset to explore large-scale movie rating data and identify meaningful patterns in audience behaviour. It combines data analysis and visualization techniques to present useful insights through an interactive Power BI dashboard.
+
+## 2. Problem Statement
+
+With thousands of movies available across different genres, identifying audience preferences and understanding movie popularity can be challenging.
+
+This project aims to analyse movie information and rating patterns to discover popular genres, understand audience interests, and generate recommendation insights based on available rating data.
+
+## 3. Project Objectives
+
+- Analyse movie datasets and audience ratings.
 - Identify popular movie genres.
-- Explore movie distribution and rating patterns.
-- Generate movie recommendations.
-- Present meaningful insights through an interactive dashboard.
+- Understand movie rating distributions.
+- Explore audience preferences and rating patterns.
+- Generate movie recommendation insights.
+- Create interactive visualizations for better understanding.
+- Present meaningful insights using a Power BI dashboard.
 
-## 3. Technologies Used
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- SQL
-- MongoDB
-- Microsoft Power BI
-- DAX
+## 4. Technologies Used
 
-## 4. Dataset
-Dataset: MovieLens
+- **Python:** Data analysis and preprocessing.
+- **Pandas:** Data manipulation and exploration.
+- **NumPy:** Numerical operations.
+- **Jupyter Notebook:** Interactive analysis.
+- **SQL:** Database querying and analysis (if used).
+- **MongoDB:** NoSQL data storage (if used).
+- **Microsoft Power BI:** Dashboard development and visualization.
+- **DAX:** Dashboard calculations (if used).
 
-The dataset contains movie information, ratings and related metadata.
+## 5. Dataset Description
 
-Source: https://grouplens.org/datasets/movielens/
+**Dataset:** MovieLens  
+**Source:** https://grouplens.org/datasets/movielens/
 
-## 5. Data Analysis Process
-1. Dataset collection
-2. Data exploration
-3. Data cleaning and preprocessing
-4. Movie and rating analysis
-5. Recommendation analysis
-6. Dashboard development
+The project uses movie-related information and audience rating records from the MovieLens dataset.
 
-## 6. Dashboard Features
+The dataset contains information such as:
+- Movie IDs
+- Movie titles
+- Genres
+- User ratings
+- Movie links
+
+The MovieLens ml-32m dataset includes approximately:
+- 87,585 movies
+- 32 million ratings
+
+## 6. Project Workflow
+
+1. **Data Collection:** Obtained movie-related data from the MovieLens dataset.
+2. **Data Exploration:** Examined dataset structure, columns, and data distribution.
+3. **Data Preprocessing:** Prepared the data for further analysis.
+4. **Exploratory Data Analysis:** Studied movie ratings, genres, and audience preferences.
+5. **Recommendation Analysis:** Explored movie recommendation insights using rating patterns.
+6. **Data Visualization:** Created charts and visual reports using Power BI.
+7. **Dashboard Development:** Presented the analysis through an interactive dashboard.
+
+## 7. Key Analysis Performed
+
+- Movie count and genre distribution analysis.
+- Average movie rating analysis.
+- Identification of highly rated movies.
+- Comparison of rating patterns.
+- Analysis of audience preferences.
+- Exploration of movie recommendation patterns.
+
+## 8. Power BI Dashboard Features
+
+The dashboard presents important movie-related insights through visual reports.
+
 - Total Movies
 - Genre-wise Movie Distribution
-- Movie Ratings Analysis
-- Audience Preference Analysis
-- Movie Recommendation Insights
-- Interactive Data Visualizations
+- Average Movie Ratings
+- Movie Rating Analysis
+- Top-Rated Movie Insights
+- Interactive Charts and Visualizations
 
-## 7. Project Files
-- Jupyter Notebook – Data exploration and analysis.
-- Dataset – Movie information and recommendation data.
-- Power BI Dashboard – Interactive data visualization.
-- Dashboard Screenshots – Sample project outputs.
+## 9. Project Files
 
-## 8. Project Outcome
-The project provides insights into movie trends, audience preferences and rating patterns through data analysis and interactive visualizations.
+- **Dataset/** – Contains the selected movie dataset files.
+- **Notebook/** – Contains the Jupyter Notebook used for data exploration.
+- **PowerBI/** – Contains the Power BI dashboard file and output screenshot.
+- **README.md** – Project documentation.
 
-## 9. Future Enhancements
-- Improve recommendation techniques.
-- Add advanced customer preference analysis.
-- Develop an interactive recommendation application.
+## 10. Key Outcomes
+
+- Explored a large movie dataset.
+- Identified patterns in movie genres and ratings.
+- Analysed audience rating trends.
+- Presented analytical findings through an interactive dashboard.
+- Developed practical experience in data exploration and visualization.
+
+## 11. Future Enhancements
+
+- Improve recommendation techniques using machine learning.
+- Include more detailed audience preference analysis.
+- Develop a web-based movie recommendation application.
+- Add advanced filtering and personalized recommendations.
+- Integrate regularly updated movie information.
+
+## 12. Conclusion
+
+The Movie Recommendation & Audience Analytics System demonstrates how data analytics can be used to understand movie trends and audience preferences. By combining data exploration with interactive visualization, the project transforms raw movie information into meaningful insights.
 
 ---
-**Project Category:** Data Analytics & Business Intelligence
+
+**Project Domain:** Data Analytics & Business Intelligence  
+**Dataset:** MovieLens  
+**Project Type:** Academic Data Analytics Project
